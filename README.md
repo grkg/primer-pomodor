@@ -1,5 +1,7 @@
 # Primer Pomodoro
 
+**Live demo:** [grkg.github.io/primer-pomodor](https://grkg.github.io/primer-pomodor/)
+
 ![Primer Pomodoro home page](screenshots/primer-pomodoro-home.png)
 
 **Primer Pomodoro** is a focus timer for organizing work into Pomodoro sessions. The project was created to apply **Primer**, GitHub’s design system, to a practical product experience. Its interface uses Primer Brand as a reference for typography, colors, components, icons, and light and dark themes.
